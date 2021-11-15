@@ -4,6 +4,7 @@
 В ответ (200) получим json with `queueId`:
 
 {
+{
     "queueId": "4b19c45b-7cf0-49ec-878a-3942e9bc515a",
     "redirectUrl": null,
     "challengeFailed": false,
@@ -11,6 +12,7 @@
     "customDataUniqueKeyViolation": false,
     "invalidQueueitEnqueueToken": false,
     "serverIsBusy": false
+}
 }
 
  Запоминаем этот ид. Он нам понадобится для дальнейших действий.
